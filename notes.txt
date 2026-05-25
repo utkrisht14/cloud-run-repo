@@ -1,0 +1,14 @@
+project id: gcp-cicd-demo-496617
+
+project hash:
+
+cloud SQL service account:
+
+cloud SQL public IP:
+
+cloud SQL private IP:
+
+cloud storage service account:
+
+account balance cloud run service url:
+
